@@ -3,7 +3,7 @@
 🎓 **Étudiante ingénieure en Informatique et Intelligence Artificielle**  
 📍 Maroc 🇲🇦 | d'origine du Gabonaise 🇬🇦
 
-Je suis étudiante en 2eme année du cycle ingénieur Informatique et Intelligence Artificielle, je suis particulièrement intéressée par  **la Data Science, le Big Data et l'Intelligence Artificielle**.
+Je suis étudiante en 2eme année du cycle ingénieur Informatique et Intelligence Artificielle, je suis particulièrement intéressée par  **la Data Science, le Big Data et l'Intelligence Artificielle** à HESTIM. 
 
 J'aime découvrir de nouvelles technologies, résoudre des problématiques diriger  et concevoir des projets. 
 
