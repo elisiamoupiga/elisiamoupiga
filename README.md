@@ -71,6 +71,12 @@ Je suis une personne curieuse, créative et passionnée par plusieurs domaines.
 
 J'aime explorer différents univers, apprendre continuellement et donner vie à mes idées.
 
+## 💼 Opportunités professionnelles
+
+Actuellement à la recherche d'un **stage PFA de 4ᵉ année**, je souhaite mettre en pratique mes compétences et approfondir mon expérience dans les domaines de la Data Science, du Machine Learning, du Big Data et de l'Intelligence Artificielle.
+
+Je suis également intéressée par les missions impliquant la gestion, la coordination et le pilotage de projets technologiques.
+
 ### 📫 Vous pouvez me contacter via 
 
 - GitHub : [@elisiamoupiga](https://github.com/elisiamoupiga)
