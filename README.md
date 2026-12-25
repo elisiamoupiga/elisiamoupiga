@@ -9,10 +9,10 @@ J'aime découvrir de nouvelles technologies, résoudre des problématiques dirig
 
 ### 🚀 Ce que je fais actuellement
 
-- 🔭 Je travaille sur des projets universitaires en Machine Learning et en robotique.
-- 🌱 J'approfondis mes connaissances en Data Science, Big Data et bases de données NoSQL.
-- 🧠 J'apprends et je pratique Python, MongoDB et les techniques de Machine Learning.
-- 💡 Je m'intéresse à l'analyse des données, à l'Intelligence Artificielle et aux systèmes intelligents.
+- 🔭 Je travaille sur des projets universitaires en *Machine Learning et en robotique.*
+- 🌱 J'approfondis mes connaissances en *Data Science, Big Data et bases de données NoSQL.*
+- 🧠 J'apprends et je pratique *Python, MongoDB et les techniques de Machine Learning.*
+- 💡 Je m'intéresse à l'analyse des données, à *l'Intelligence Artificielle et aux systèmes intelligents.*
 - 🤝 Je suis ouverte aux opportunités de stage, aux collaborations techniques et aux nouvelles expériences d'apprentissage.
 
 ### 🛠️ Technologies et outils
